@@ -1,3 +1,10 @@
 API http://one-drupal-demo.technikh.com/onedrupal/api/v1/content?search_keys=chicago
 
-param ?search_keys=chicago
+param: ?search_keys=chicago
+
+Add auto complete search box to RecyclerView list of content at https://github.com/onedrupal/One-Drupal-Android/blob/master/app/src/main/res/layout/fragment_ad_redsox.xml
+
+https://github.com/onedrupal/One-Drupal-Android/blob/a02775001a24af710435f973fa36c5d3a56585a0/app/src/main/java/com/technikh/onedrupal/activities/ActivityDashboard.java#L394
+`ArrayList<MyObject> categories = new ArrayList<>();`
+`categories.add(child);`
+`constructTree();`
