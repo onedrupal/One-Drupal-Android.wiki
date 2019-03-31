@@ -23,3 +23,4 @@ http://drupal-8-6-10.dd:8083/entity/field_storage_config/node.field_tags
 http://drupal-8-6-10.dd:8083/entity/field_config/node.article.field_tags
 
 http://one-drupal-demo.technikh.com/onedrupal/content/all/20+17?search_keys=red
+The depth will match nodes tagged with terms in the hierarchy. For example, if you have the term "fruit" and a child term "apple", with a depth of 1 (or higher) then filtering for the term "fruit" will get nodes that are tagged with "apple" as well as "fruit". If negative, the reverse is true; searching for "apple" will also pick up nodes tagged with "fruit" if depth is -1 (or lower).
