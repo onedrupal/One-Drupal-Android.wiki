@@ -1,4 +1,6 @@
 Issues:
+1. Automatic hide filters
+1. filter hierarchy - second level
 1. column grid - portrait, 4 on landscape - more on tablet
 1. Zoom - cutting edges
 1. in zoom mode - disable pagerview - don't go to second image on swipe right
